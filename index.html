@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio | Laskar Nur Al Ghifari</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#" class="logo" aria-label="Beranda">L.</a>
+
+            <div class="nav-menu">
+                <button class="nav-link active" data-page="beranda">Beranda</button>
+                <button class="nav-link" data-page="profil">Profil</button>
+                <button class="nav-link" data-page="skill">Skill</button>
+                <button class="nav-link" data-page="proyek">Proyek</button>
+                <button class="nav-link" data-page="kontak">Kontak</button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HALAMAN BERANDA
+        ========================== -->
+        <section id="beranda" class="page active">
+
+            <div class="home-container">
+
+                <div class="home-content">
+
+                    <p class="home-welcome">
+                        Welcome to my profile
+                    </p>
+
+                    <h1 class="home-title">
+                        PORTOFOLIO
+                    </h1>
+
+                    <div class="home-identity">
+                        <h2>Laskar Nur Al Ghifari</h2>
+                        <p>Future Web Developer</p>
+                    </div>
+
+                </div>
+
+                <!-- FOTO BERANDA -->
+                <div class="home-photo">
+                    <img
+                        src="foto-laskar.png"
+                        alt="Foto Laskar Nur Al Ghifari"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             HALAMAN PROFIL
+        ========================== -->
+        <section id="profil" class="page" hidden>
+
+            <div class="section-container profile-container">
+
+                <!-- TEKS PROFIL -->
+                <div class="profile-text">
+
+                    <p class="section-label">
+                        GET TO KNOW ME
+                    </p>
+
+                    <h1 class="profile-title">
+                        Halo, Saya <span>Laskar!</span>
+                    </h1>
+
+                    <h3 class="profile-subtitle">
+                        Future Web Developer
+                    </h3>
+
+                    <p class="profile-description">
+                        Mahasiswa Sistem Informasi di UIN Syarif
+                        Hidayatullah Jakarta. Saya memiliki ketertarikan
+                        pada dunia teknologi, khususnya pengembangan
+                        website dan aplikasi. Saya mengikuti kegiatan
+                        HITLAB Web Development untuk mempelajari
+                        pemrograman dari dasar, mengembangkan kemampuan,
+                        dan membuat produk digital yang bermanfaat.
+                    </p>
+
+                    <h4 class="social-title">Temukan Saya</h4>
+
+                    <div class="social-links">
+
+                        <!-- LinkedIn -->
+                        <a
+                            href="https://www.linkedin.com/in/laskar-nur-al-ghifari-66510a429/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-icon"
+                            aria-label="LinkedIn"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18H5.8V9.5h2.5ZM7 8.3a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9ZM19 18h-2.5v-4.1c0-1-.02-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18H11V9.5h2.4v1.2h.04a2.65 2.65 0 0 1 2.4-1.3c2.6 0 3.1 1.7 3.1 3.9Z"/>
+                            </svg>
+                        </a>
+
+                        <!-- GitHub -->
+                        <a
+                            href="https://github.com/kkarpacil"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-icon"
+                            aria-label="GitHub"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 .9a11.1 11.1 0 0 0-3.5 21.63c.55.1.76-.24.76-.53v-2.06c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.69 2.59 1.2 3.22.91.1-.72.39-1.2.7-1.47-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.24-5.1 5.51.4.35.76 1.03.76 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/>
+                            </svg>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a
+                            href="https://www.instagram.com/laskarnur_"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-icon"
+                            aria-label="Instagram"
+                        >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2Zm5 2.3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2.2a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6Zm5.7-3.1a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z"/>
+                            </svg>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOTO PROFIL -->
+                <div class="profile-image-area">
+
+                    <div class="profile-yellow-circle"></div>
+
+                    <img
+                        src="foto-laskar.png"
+                        alt="Foto Profil Laskar"
+                        class="profile-photo"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             HALAMAN SKILL
+        ========================== -->
+        <section id="skill" class="page" hidden>
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <p class="section-label">WHAT I CAN DO</p>
+                    <h1 class="section-title">My <span>Skills</span></h1>
+                    <p class="section-description">
+                        Kemampuan dasar yang sedang saya pelajari dan kembangkan.
+                    </p>
+                </div>
+
+                <div class="skill-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">&lt;/&gt;</div>
+                        <h2>HTML</h2>
+                        <p>
+                            Memahami dasar HTML untuk membuat struktur halaman
+                            website, menggunakan elemen HTML, dan menyusun
+                            konten web dengan baik.
+                        </p>
+                        <span class="skill-level">Basic</span>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">#</div>
+                        <h2>CSS</h2>
+                        <p>
+                            Memahami dasar CSS untuk mengatur tampilan website,
+                            seperti warna, ukuran teks, jarak antar elemen,
+                            dan tata letak halaman.
+                        </p>
+                        <span class="skill-level">Basic</span>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">{ }</div>
+                        <h2>C Programming</h2>
+                        <p>
+                            Memahami dasar pemrograman C, termasuk variabel,
+                            tipe data, operator, percabangan, dan perulangan
+                            dalam program sederhana.
+                        </p>
+                        <span class="skill-level">Basic</span>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             HALAMAN PROYEK
+        ========================== -->
+        <section id="proyek" class="page" hidden>
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <p class="section-label">MY WORK</p>
+                    <h1 class="section-title">My <span>Project</span></h1>
+                    <p class="section-description">
+                        Salah satu proyek yang telah saya kembangkan.
+                    </p>
+                </div>
+
+                <div class="project-container">
+
+                    <article class="project-card">
+
+                        <div class="project-number">01</div>
+
+                        <p class="project-category">WEB DEVELOPMENT</p>
+
+                        <h2>Personal Portfolio Website</h2>
+
+                        <p class="project-description">
+                            Website portofolio pribadi yang dikembangkan
+                            menggunakan HTML untuk menampilkan informasi diri,
+                            profil, kemampuan, dan kontak. Proyek ini merupakan
+                            salah satu hasil pembelajaran Web Development
+                            sekaligus langkah awal saya dalam memahami proses
+                            pembuatan website.
+                        </p>
+
+                        <a
+                            href="https://kkarpacil.github.io/portofolio-laskar/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link"
+                        >
+                            Lihat Proyek <span>↗</span>
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             HALAMAN KONTAK
+        ========================== -->
+        <section id="kontak" class="page" hidden>
+
+            <div class="section-container contact-container">
+
+                <div class="section-heading">
+                    <p class="section-label">GET IN TOUCH</p>
+                    <h1 class="section-title">Contact <span>Me</span></h1>
+                    <p class="section-description">
+                        Silakan tinggalkan pesan melalui formulir berikut.
+                    </p>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Masukkan nama kamu"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Masukkan email kamu"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Tuliskan pesan kamu di sini..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Kirim Pesan
+                    </button>
+
+                    <p id="form-status" class="form-status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Laskar Nur Al Ghifari. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
